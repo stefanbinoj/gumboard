@@ -42,6 +42,7 @@ import {
 import { ProfileDropdown } from "@/components/profile-dropdown";
 import { Skeleton } from "@/components/ui/skeleton";
 import { formatLastActivity } from "@/lib/utils";
+import { ThemeToggler } from "@/components/theme-toggle";
 
 // Dashboard-specific extended types
 export type DashboardBoard = Board & {
@@ -205,6 +206,7 @@ export default function Dashboard() {
             </Button>
 
             <ProfileDropdown user={user} />
+            <ThemeToggler />
           </div>
         </div>
       </nav>
